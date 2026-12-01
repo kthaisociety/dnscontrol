@@ -66,6 +66,20 @@ D(
     "q2xp4x6bkfhgn7roatfdueceyezfagze.dkim.amazonses.com.",
   ),
 
+  // amazon ses DKIM (kthais-production AWS account, IT-121)
+  CNAME(
+    "4dfkjpo5tee4x2mq3x4hdx6ogplmq5tr._domainkey",
+    "4dfkjpo5tee4x2mq3x4hdx6ogplmq5tr.dkim.amazonses.com.",
+  ),
+  CNAME(
+    "mwfjhtpvsicarqu4zmkefjyulgm2jtkq._domainkey",
+    "mwfjhtpvsicarqu4zmkefjyulgm2jtkq.dkim.amazonses.com.",
+  ),
+  CNAME(
+    "v3ffshzkuh5fg4az7zbfqbsmvx6cutut._domainkey",
+    "v3ffshzkuh5fg4az7zbfqbsmvx6cutut.dkim.amazonses.com.",
+  ),
+
   // amazon ses mail-from subdomain
   MX("ses", 10, "feedback-smtp.eu-north-1.amazonses.com."),
   TXT("ses", "v=spf1 include:amazonses.com ~all"),
