@@ -80,6 +80,20 @@ D(
     "v3ffshzkuh5fg4az7zbfqbsmvx6cutut.dkim.amazonses.com.",
   ),
 
+  // amazon ses DKIM (kthais-staging AWS account)
+  CNAME(
+    "3jdj56hfxsocye4bb57q7jpmyi25nml4._domainkey",
+    "3jdj56hfxsocye4bb57q7jpmyi25nml4.dkim.amazonses.com.",
+  ),
+  CNAME(
+    "6uejflt5ircfwqtybkc52yae7uakct4p._domainkey",
+    "6uejflt5ircfwqtybkc52yae7uakct4p.dkim.amazonses.com.",
+  ),
+  CNAME(
+    "fl3mtudp3he2llbzqldvzr6ry3fnlpno._domainkey",
+    "fl3mtudp3he2llbzqldvzr6ry3fnlpno.dkim.amazonses.com.",
+  ),
+
   // amazon ses mail-from subdomain
   MX("ses", 10, "feedback-smtp.eu-north-1.amazonses.com."),
   TXT("ses", "v=spf1 include:amazonses.com ~all"),
