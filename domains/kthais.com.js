@@ -145,6 +145,11 @@ D(
   HOST_SYNAPSE("lucid"),
   HOST_SYNAPSE("lucid-staging"),
 
+  // orbit, the growth team's member dashboards (one image: API under /api, frontend elsewhere)
+  // https://github.com/kthaisociety/orbit
+  HOST_SYNAPSE("orbit"),
+  HOST_SYNAPSE("orbit-staging"),
+
   // staging, the main site's staging (one host: API under /api/v1, frontend elsewhere)
   // NOTE: the main site's own name, so no <project>-staging prefix.
   // https://github.com/kthaisociety/kthais-frontend
