@@ -145,6 +145,11 @@ D(
   HOST_SYNAPSE("lucid"),
   HOST_SYNAPSE("lucid-staging"),
 
+  // orbit, the growth team's member dashboards (one image: API under /api, frontend elsewhere)
+  // https://github.com/kthaisociety/orbit
+  HOST_SYNAPSE("orbit"),
+  HOST_SYNAPSE("orbit-staging"),
+
   // agneta-staging, the MCP server that collects Advisors' interviews (staging only:
   // production waits for agneta's real sign-in through identity-service)
   // https://github.com/kthaisociety/agneta
