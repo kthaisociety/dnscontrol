@@ -145,6 +145,11 @@ D(
   HOST_SYNAPSE("lucid"),
   HOST_SYNAPSE("lucid-staging"),
 
+  // agneta-staging, the MCP server that collects Advisors' interviews (staging only:
+  // production waits for agneta's real sign-in through identity-service)
+  // https://github.com/kthaisociety/agneta
+  HOST_SYNAPSE("agneta-staging"),
+
   // staging, the main site's staging (one host: API under /api/v1, frontend elsewhere)
   // NOTE: the main site's own name, so no <project>-staging prefix.
   // https://github.com/kthaisociety/kthais-frontend
