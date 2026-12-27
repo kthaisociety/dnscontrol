@@ -12,6 +12,12 @@ D(
   // NOTE: ktha.is is for short links.
   HOST_SYNAPSE("app"),
 
+  // kortslutning, this zone's URL shortener: its staging dashboard and short links
+  // https://github.com/kthaisociety/kortslutning
+  HOST_SYNAPSE("app-staging"),
+  HOST_SYNAPSE("staging"),
+  HOST_SYNAPSE("www.staging"),
+
   LE_CAA,
   END,
 );
